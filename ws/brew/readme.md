@@ -5,12 +5,10 @@ packages installed only as dependencies are omitted; Homebrew manages those as
 needed. `npm` is included with `node`, `redis-cli` with `redis`, while `rustup`
 manages Rust toolchains.
 
-## Update casks
+## Update packages and casks
 
 ```sh
-brew update
-brew outdated --cask
-brew upgrade --cask
+brew upgrade
 ```
 
 ## Dev tools

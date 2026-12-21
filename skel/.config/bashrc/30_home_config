@@ -37,8 +37,8 @@ shopt -s globstar
 alias ll='ls -al'
 
 # Codex model shortcuts
-alias cxs='codex -m gpt-6.2-sol -c model_reasoning_effort=medium'
-alias cxl='codex -m gpt-6-luna -c model_reasoning_effort=medium'
+alias cxs='codex -m gpt-6.2-sol'
+alias cxl='codex -m gpt-6-luna'
 
 # Use vi on the cmd line
 set -o vi

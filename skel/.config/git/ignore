@@ -7,3 +7,5 @@ __pycache__/
 
 .auto_project
 .lazy.lua
+
+**/.claude/settings.local.json

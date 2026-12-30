@@ -145,7 +145,9 @@ brew install \
   fluxcd/tap/flux \
   helm \
   kubernetes-cli \
-  kustomize
+  kustomize \
+  age \
+  sops
   # argocd \
   # kubeseal
 ```

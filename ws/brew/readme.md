@@ -142,7 +142,7 @@ when present.
 ```sh
 brew install \
   k9s \
-  fluxcd/tap/flux \
+  fluxcd \
   helm \
   kubernetes-cli \
   kustomize \
